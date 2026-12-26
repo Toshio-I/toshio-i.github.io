@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://toshio-i.github.io/dining-logbook/sitemap.xml
+Sitemap: https://toshio-i.github.io/craft-beer-hunter/sitemap.xml
+Sitemap: https://toshio-i.github.io/coffee-mania/sitemap.xml
+Sitemap: https://toshio-i.github.io/wine-collection/sitemap.xml
